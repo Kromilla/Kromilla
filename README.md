@@ -182,10 +182,9 @@ const carlos = {
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
 - 🎉 Merged PR in [Kromilla/boxboxcuriosos-media](https://github.com/Kromilla/boxboxcuriosos-media)
-- 🎉 Opened PR in [Kromilla/clima-plataforma](https://github.com/Kromilla/clima-plataforma)
+- 🔨 Created branch in [Kromilla/clima-plataforma](https://github.com/Kromilla/clima-plataforma)
 - 💪 Pushed 1 commit to [Kromilla/practica-2-analisis-numerico](https://github.com/Kromilla/practica-2-analisis-numerico)
 - 🔨 Created branch in [Kromilla/calculadora-jacobi-gauss-seidel](https://github.com/Kromilla/calculadora-jacobi-gauss-seidel)
-- ⭐ Starred [Kromilla/github-profile-toolkit](https://github.com/Kromilla/github-profile-toolkit)
 <!--END_SECTION:activity-->
 
 ---
