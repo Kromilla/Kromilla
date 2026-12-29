@@ -181,6 +181,7 @@ const carlos = {
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
+- 🎉 Merged PR in [Kromilla/f1-telemetry-lab](https://github.com/Kromilla/f1-telemetry-lab)
 - 💪 Pushed 1 commit to [Kromilla/boxboxcuriosos-media](https://github.com/Kromilla/boxboxcuriosos-media)
 <!--END_SECTION:activity-->
 
