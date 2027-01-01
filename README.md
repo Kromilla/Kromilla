@@ -182,7 +182,7 @@ const carlos = {
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
 - 💪 Pushed 1 commit to [Kromilla/boxboxcuriosos-media](https://github.com/Kromilla/boxboxcuriosos-media)
-- 💪 Pushed 1 commit to [Kromilla/f1-telemetry-lab](https://github.com/Kromilla/f1-telemetry-lab)
+- 🎉 Opened PR in [Kromilla/f1-telemetry-lab](https://github.com/Kromilla/f1-telemetry-lab)
 <!--END_SECTION:activity-->
 
 ---
